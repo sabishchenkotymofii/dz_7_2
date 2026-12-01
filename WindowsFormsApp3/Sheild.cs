@@ -7,7 +7,6 @@ using System.Threading.Tasks;
 namespace WindowsFormsApp3
 {
     internal class Shield : Items
-
     {
         protected int _defense;
     }
